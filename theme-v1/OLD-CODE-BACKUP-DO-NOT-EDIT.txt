@@ -1,8 +1,9 @@
+
 تفعيل
 اعلي ال header
 تفعيل محرر html
 
-<link rel="stylesheet" type="text/css" href="https://files.easy-orders.net/1775485979425781398xevexs.js" />
+<link rel="stylesheet" type="text/css" href="https://files.easy-orders.net/1775485979425781398xevexs-theeee.js" />
 
 <style>
 /* تنسيق الكروت لتشبه الأبلكيشن */
@@ -15,7 +16,7 @@
 .product-title { color: #ffffff !important; font-size: 15px !important; }
 </style>
 <link rel="stylesheet" type="text/css" href="https://files.easy-orders.net/1775583244387312132xevexs-style.css" />
-<link rel="stylesheet" type="text/css" href="https://files.easy-orders.net/1775485979425781398xevexs.js" />
+<link rel="stylesheet" type="text/css" href="https://files.easy-orders.net/1775485979425781398xevexs-theeee.js" />
 
 <style>
 /* تنسيق الكروت لتشبه الأبلكيشن */
@@ -68,6 +69,10 @@ console.log("Tracking Active for Xevexs");
 اسفل ال product gallery
 تفعيل محرر html
 
+
+
+
+
 الكود بالاعلي بلغة html
 اعلي نموذج الشراء
 تفعيل محرر html
@@ -97,7 +102,9 @@ footer { padding-top: 20px !important; }
 </style>
 
 <style>
-footer:not(.footer) { display: none !important; }
+footer:not(.footer) {
+  display: none !important;
+}
 </style>
 <script src="script.js"></script>
 <script>
@@ -105,25 +112,70 @@ document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll(".xevexs-acc-label").forEach(item => {
         item.addEventListener("click", function () {
             const parent = this.parentElement;
+
             document.querySelectorAll(".xevexs-acc-row").forEach(row => {
-                if (row !== parent) row.classList.remove("active");
+                if (row !== parent) {
+                    row.classList.remove("active");
+                }
             });
+
             parent.classList.toggle("active");
         });
     });
 });
 </script>
 <style>
-footer:not(.xevexs-footer-fixed) { display: none !important; }
+footer:not(.xevexs-footer-fixed) {
+  display: none !important;
+}
 </style>
 
-<!-- النسخة الاحتياطية الكاملة كما أُرسلت سابقاً محفوظة محلياً ضمن الحزمة الأصلية؛ هذا الملف نسخة نصية احتياطية للمقاطع الأساسية. -->
+<style>
+footer { padding-top: 20px !important; }
+</style>
 
-<!-- Footer original HTML and CSS -->
+<style>
+footer:not(.footer) {
+  display: none !important;
+}
+</style>
+<script src="script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(".xevexs-acc-label").forEach(item => {
+        item.addEventListener("click", function () {
+            const parent = this.parentElement;
+
+            document.querySelectorAll(".xevexs-acc-row").forEach(row => {
+                if (row !== parent) {
+                    row.classList.remove("active");
+                }
+            });
+
+            parent.classList.toggle("active");
+        });
+    });
+});
+</script>
+<style>
+footer:not(.xevexs-footer-fixed) {
+  display: none !important;
+}
+</style>
+
+الكود بالاعلي بلغة html
+اسفل ال footer
+تفعيل محرر html
+
 <div class="xevexs-footer-fixed">
+
+  <!-- الاقسام -->
   <div class="xevexs-acc-row">
     <input type="checkbox" id="sec1">
-    <label for="sec1" class="xevexs-acc-label">الأقسام <span>+</span></label>
+    <label for="sec1" class="xevexs-acc-label">
+      الأقسام
+      <span>+</span>
+    </label>
     <div class="xevexs-acc-box">
       <a href="/collections/Electronicss">إلكترونيات</a>
       <a href="/collections/mlabes">ملابس وشنط</a>
@@ -139,40 +191,274 @@ footer:not(.xevexs-footer-fixed) { display: none !important; }
       <a href="/collections/AghezahManzelya">المنزل والديكور</a>
     </div>
   </div>
+
+  <!-- خدمة العملاء -->
   <div class="xevexs-acc-row">
     <input type="checkbox" id="sec2">
-    <label for="sec2" class="xevexs-acc-label">خدمة العملاء <span>+</span></label>
+    <label for="sec2" class="xevexs-acc-label">
+      خدمة العملاء
+      <span>+</span>
+    </label>
     <div class="xevexs-acc-box">
       <a href="/pages/contact-us">اتصل بنا</a>
       <a href="/pages/about-us">من نحن</a>
       <a href="/pages/shipping-policy">سياسة الشحن</a>
     </div>
   </div>
+
+  <!-- سوشيال -->
   <div class="xevexs-social-icons">
-    <a href="http://facebook.com/xevexsstore">Facebook</a>
-    <a href="https://www.instagram.com/xevexs.store">Instagram</a>
-    <a href="https://www.tiktok.com/@xevexs.store">TikTok</a>
-    <a href="https://wa.me/201023901354">WhatsApp</a>
+    <a href="http://facebook.com/xevexsstore" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com/xevexs.store" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.tiktok.com/@xevexs.store" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+    <a href="https://wa.me/201023901354" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
   </div>
+
+  <!-- Credits -->
   <div class="xevexs-credits">
     <p>by Xevexs – All Rights Reserved © 2026</p>
-    <p>POWERED BY <a href="/">XEVEXS</a></p>
-    <p>Designed by <a href="https://wa.me/201023901354">Ahmed Elnaggar</a></p>
+    <p>
+      POWERED BY 
+      <a href="/" style="color:#00bcd4;font-weight:bold;text-decoration:none;">XEVEXS</a>
+    </p>
+    <p>
+      Designed by 
+      <a href="https://wa.me/201023901354" target="_blank" style="color:#2ecc71;font-weight:bold;text-decoration:none;">
+        Ahmed Elnaggar
+      </a>
+    </p>
   </div>
+
+  <!-- مسافة سفلية إضافية -->
   <div class="xevexs-bottom-spacer"></div>
+
 </div>
+
 <style>
-.xevexs-footer-fixed { background:#000; color:#fff; direction:rtl; font-family:'Cairo',sans-serif; }
-.xevexs-acc-row input { display:none; }
-.xevexs-acc-label { display:flex; justify-content:space-between; padding:18px 20px; cursor:pointer; border-bottom:1px solid #111; background:#000; color:#fff; }
-.xevexs-acc-box { max-height:0; overflow:hidden; background:#fff; transition:.4s; }
-.xevexs-acc-row input:checked ~ .xevexs-acc-box { max-height:1000px; padding:10px 20px; }
-.xevexs-acc-box a { display:block; color:#000 !important; padding:10px 0; text-decoration:none; font-weight:500; border-bottom:1px solid #eee; }
-.xevexs-acc-box a:last-child { border-bottom:none; }
-.xevexs-social-icons { text-align:center; padding:25px 0; }
-.xevexs-social-icons a { color:#fff; font-size:22px; margin:0 15px; }
-.xevexs-credits { text-align:center; font-size:11px; color:#555; padding-bottom:20px; }
-.xevexs-bottom-spacer { height:80px; }
+footer { padding-top: 60px !important; }
+</style> 
+
+<style>
+.xevexs-footer-fixed {
+  background:#000;
+  color:#fff;
+  direction:rtl;
+  font-family:'Cairo',sans-serif;
+}
+
+/* إخفاء checkbox */
+.xevexs-acc-row input {
+  display:none;
+}
+
+.xevexs-acc-label {
+  display:flex;
+  justify-content:space-between;
+  padding:18px 20px;
+  cursor:pointer;
+  border-bottom:1px solid #111;
+  background: #000;
+  color: #fff;
+}
+
+/* إخفاء المحتوى */
+.xevexs-acc-box {
+  max-height:0;
+  overflow:hidden;
+  background:#fff; /* خلفية بيضاء لتناسب اللون الأسود للينكات */
+  transition:0.4s;
+}
+
+/* لما يتفتح */
+.xevexs-acc-row input:checked ~ .xevexs-acc-box {
+  max-height:1000px; /* زيادة الطول ليستوعب كل الأقسام */
+  padding:10px 20px;
+}
+
+.xevexs-acc-box a {
+  display:block;
+  color:#000 !important; /* لون أسود للينكات */
+  padding:10px 0;
+  text-decoration:none;
+  font-weight: 500;
+  border-bottom: 1px solid #eee;
+}
+
+.xevexs-acc-box a:last-child {
+  border-bottom: none;
+}
+
+.xevexs-social-icons {
+  text-align:center;
+  padding:25px 0;
+}
+
+.xevexs-social-icons a {
+  color:#fff;
+  font-size:22px;
+  margin:0 15px;
+}
+
+.xevexs-credits {
+  text-align:center;
+  font-size:11px;
+  color:#555;
+  padding-bottom: 20px;
+}
+
+/* مسافة سفلية إضافية لمنع التصاق الكلام بالأسفل */
+.xevexs-bottom-spacer {
+  height: 80px; 
+}
 </style>
 
-<!-- Original WhatsApp links in legacy footer: https://wa.me/201023901354 -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<div class="xevexs-footer-fixed">
+
+  <!-- الاقسام -->
+  <div class="xevexs-acc-row">
+    <input type="checkbox" id="sec1">
+    <label for="sec1" class="xevexs-acc-label">
+      الأقسام
+      <span>+</span>
+    </label>
+    <div class="xevexs-acc-box">
+      <a href="/collections/Electronicss">إلكترونيات</a>
+      <a href="/collections/mlabes">ملابس وشنط</a>
+      <a href="/collections/AghezahManzelyas">أجهزة منزلية</a>
+      <a href="/collections/Electronics">إلكترونيات وسمارت</a>
+      <a href="/collections/Beauty-products">العناية والجمال</a>
+      <a href="/collections/Baby">مستلزمات الأطفال</a>
+      <a href="/collections/Cleaning-products">منتجات التنظيف</a>
+      <a href="/collections/Skin-care-products">العناية الشخصية</a>
+      <a href="/collections/Fitness-equipment">منتجات صحية</a>
+      <a href="/collections/Kitchen-and-beverages">أدوات المطبخ</a>
+      <a href="/collections/Car-accessories">مستلزمات السيارات</a>
+      <a href="/collections/AghezahManzelya">المنزل والديكور</a>
+    </div>
+  </div>
+
+  <!-- خدمة العملاء -->
+  <div class="xevexs-acc-row">
+    <input type="checkbox" id="sec2">
+    <label for="sec2" class="xevexs-acc-label">
+      خدمة العملاء
+      <span>+</span>
+    </label>
+    <div class="xevexs-acc-box">
+      <a href="/pages/contact-us">اتصل بنا</a>
+      <a href="/pages/about-us">من نحن</a>
+      <a href="/pages/shipping-policy">سياسة الشحن</a>
+    </div>
+  </div>
+
+  <!-- سوشيال -->
+  <div class="xevexs-social-icons">
+    <a href="http://facebook.com/xevexsstore" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com/xevexs.store" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.tiktok.com/@xevexs.store" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+    <a href="https://wa.me/201023901354" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+
+  <!-- Credits -->
+  <div class="xevexs-credits">
+    <p>by Xevexs – All Rights Reserved © 2026</p>
+    <p>
+      POWERED BY 
+      <a href="/" style="color:#00bcd4;font-weight:bold;text-decoration:none;">XEVEXS</a>
+    </p>
+    <p>
+      Designed by 
+      <a href="https://wa.me/201023901354" target="_blank" style="color:#2ecc71;font-weight:bold;text-decoration:none;">
+        Ahmed Elnaggar
+      </a>
+    </p>
+  </div>
+
+  <!-- مسافة سفلية إضافية -->
+  <div class="xevexs-bottom-spacer"></div>
+
+</div>
+
+<style>
+footer { padding-top: 60px !important; }
+</style> 
+
+<style>
+.xevexs-footer-fixed {
+  background:#000;
+  color:#fff;
+  direction:rtl;
+  font-family:'Cairo',sans-serif;
+}
+
+/* إخفاء checkbox */
+.xevexs-acc-row input {
+  display:none;
+}
+
+.xevexs-acc-label {
+  display:flex;
+  justify-content:space-between;
+  padding:18px 20px;
+  cursor:pointer;
+  border-bottom:1px solid #111;
+  background: #000;
+  color: #fff;
+}
+
+/* إخفاء المحتوى */
+.xevexs-acc-box {
+  max-height:0;
+  overflow:hidden;
+  background:#fff; /* خلفية بيضاء لتناسب اللون الأسود للينكات */
+  transition:0.4s;
+}
+
+/* لما يتفتح */
+.xevexs-acc-row input:checked ~ .xevexs-acc-box {
+  max-height:1000px; /* زيادة الطول ليستوعب كل الأقسام */
+  padding:10px 20px;
+}
+
+.xevexs-acc-box a {
+  display:block;
+  color:#000 !important; /* لون أسود للينكات */
+  padding:10px 0;
+  text-decoration:none;
+  font-weight: 500;
+  border-bottom: 1px solid #eee;
+}
+
+.xevexs-acc-box a:last-child {
+  border-bottom: none;
+}
+
+.xevexs-social-icons {
+  text-align:center;
+  padding:25px 0;
+}
+
+.xevexs-social-icons a {
+  color:#fff;
+  font-size:22px;
+  margin:0 15px;
+}
+
+.xevexs-credits {
+  text-align:center;
+  font-size:11px;
+  color:#555;
+  padding-bottom: 20px;
+}
+
+/* مسافة سفلية إضافية لمنع التصاق الكلام بالأسفل */
+.xevexs-bottom-spacer {
+  height: 80px; 
+}
+</style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+الكود بالاعلي بلغة html
